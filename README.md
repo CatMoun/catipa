@@ -19,7 +19,7 @@ A versão em browser do Catipa G2P pode ser acessada em:
 O módulo G2P foi desenvolvido ao final de 2025 com o objetivo de fortalecer a codificação e torná-la acessível para uso público, acadêmico e empresarial.
 
 - Status atual: PB neutro e PE de Lisboa;
-- Planejado: variantes regionais do PB.
+- Planejado: variantes regionais.
 
 ## Documentação
 
