@@ -6,12 +6,11 @@ Catipa é uma codificação fonêmica alfanumérica específica para a língua p
 
 - Codificação fonêmica ASCII, inspirada em princípios do ARPAbet;
 - Desenvolvida inicialmente em 2019 para síntese vocal;
-- Inventários para português brasileiro (PB) e português europeu (PE);
-- G2P atualmente disponível apenas para português brasileiro neutro.
+- Inventários para português brasileiro (PB) e português europeu (PE).
 
 ## Demonstração
 
-A versão em browser do Catipa pode ser acessada em:
+A versão em browser do Catipa G2P pode ser acessada em:
 
 **https://catmoun.github.io/catipa/**
 
@@ -19,8 +18,8 @@ A versão em browser do Catipa pode ser acessada em:
 
 O módulo G2P foi desenvolvido ao final de 2025 com o objetivo de fortalecer a codificação e torná-la acessível para uso público, acadêmico e empresarial.
 
-- Status atual: PB neutro;
-- Planejado: variantes regionais do PB e suporte ao PE.
+- Status atual: PB neutro e PE de Lisboa;
+- Planejado: variantes regionais do PB.
 
 ## Documentação
 
@@ -36,8 +35,7 @@ Contribuições são bem-vindas. Sugestões, correções e propostas de expansã
 
 ## Planejamentos Futuros
 
-- Expansão do G2P para variedades regionais do português brasileiro;
-- Integração do inventário do português europeu ao G2P.
+- Expansão do G2P para variedades regionais.
 
 ## Versões
 
